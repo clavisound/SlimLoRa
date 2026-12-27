@@ -1,3 +1,5 @@
+![SlimLoRa logo](https://krg.etraq.eu/minisites/lora/SlimLoRa.svg)
+
 ![CI](https://github.com/clavisound/SlimLoRa/actions/workflows/main.yml/badge.svg) [![Arduino CI](https://github.com/clavisound/SlimLoRa/actions/workflows/arduino-cli.yml/badge.svg)](https://github.com/clavisound/SlimLoRa/actions/workflows/arduino-cli.yml)
 
 # SlimLoRa - Probably the easiest and smallest footprint LoRaWAN library for Arduino and EU868.
@@ -7,8 +9,6 @@ This library is probably the most easy to use LoRaWAN library. The target is LoR
 SlimLoRa needs around 12558 Bytes* (13kBytes). SlimLoRa gives LoRaWAN life to old μCUs like the ATmega 328 with 32kBytes of flash. For SAMD with an external I2C EEPROM, it needs ~32kB. The price of 32-bits?
 
 \* in fact, I think the overhead is around 9kBytes.
-
-[SlimLoRa MAC response in MAC command via Helium original console.](https://krg.etraq.eu/minisites/lora/mac-command-response_crop.png)
 
 The majority of the work was done by Hendrik Hagendorn and Ideetron B.V. Thanks to both of them. I ported the library to Arduino, expanded the most important MAC commands, enabled application downlinks, enabled ACKs for confirmed downlinks, and corrected the channel for SF7BW250.
 
@@ -56,6 +56,9 @@ If you want to maximize the non-blocking time of SlimLoRa, you can adjust the va
 - [x] Semi non-blocking ability between TX > RX1 and RX1 > RX2.
 
 # MAC commands supported.
+
+![SlimLoRa ADR response via chirpstack.](https://krg.etraq.eu/minisites/lora/chirpstack-adr-accepted.png )
+![SlimLoRa ADR response via Helium original console.](https://krg.etraq.eu/minisites/lora/mac-command-response_crop.png)
 
 - [x] ADR for Data Rate and TxPower. After joining with SF9 in a different room from the gateway (RSSI -85), TTN sends an SF7 (or SF8) ADR command and SlimLoRa conforms.
 - [x] NbTrans
